@@ -7,6 +7,10 @@ out/
 vitest-results.json
 *.log
 
+# Cloudflare OpenNext 构建产物（不入库）
+.open-next/
+.wrangler/
+
 # AI 工具产物（本机会话/缓存数据，不入库）
 .mimosa/
 .zcode/
